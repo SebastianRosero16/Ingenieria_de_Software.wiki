@@ -1,6 +1,7 @@
 Nombre: Sebastian Orlando Manchabajoy Rosero
 Id: 899013
-CASO DE ESTUDIO: FANDROID (1)
+
+**CASO DE ESTUDIO: FANDROID (1)**
 
 REQUERIMIENTOS FUNCIONALES
 
