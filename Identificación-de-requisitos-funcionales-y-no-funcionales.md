@@ -1,8 +1,8 @@
 Nombre: Sebastian Orlando Manchabajoy Rosero
 Id: 899013
-CASO DE ESTUDIO: FANDROID (1)
+````# CASO DE ESTUDIO: FANDROID (1)````
 
-REQUERIMIENTOS FUNCIONALES
+**REQUERIMIENTOS FUNCIONALES**
 •	Creación de cuenta de usuario: El sistema debe permitir a los usuarios registrarse y crear una cuenta única.
 •	Asociación de tarjeta de crédito: Los usuarios deben poder vincular una tarjeta de crédito a su cuenta para realizar pagos.
 •	Almacenamiento seguro de información de pago: La información de la tarjeta de crédito debe ser almacenada de forma segura y encriptada para proteger los datos del usuario.
@@ -11,7 +11,9 @@ REQUERIMIENTOS FUNCIONALES
 •	Generación de facturas: El sistema debe generar facturas electrónicas por cada compra realizada.
 •	Gestión de cuenta: Los usuarios deben poder acceder a su cuenta para ver el historial de compras, actualizar la información personal y la información de pago.
 
-REQUERIMIENTOS NO FUNCIONALES
+**REQUERIMIENTOS NO FUNCIONALES**
+
+***
 •	Disponibilidad: El sistema debe estar disponible al menos el 99.9% del tiempo.
 •	Rendimiento: El tiempo de respuesta promedio para cargar debe ser inferior a 2 segundos.
 •	Seguridad: Todos los datos de los usuarios, especialmente la información de las tarjetas de crédito, deben ser encriptados utilizando protocolos de seguridad. Se realizarán auditorías de seguridad al menos una vez al año.
