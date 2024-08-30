@@ -3,7 +3,7 @@ Id: 899013
 
 ### CASO DE ESTUDIO: FANDROID (1)
 
-REQUERIMIENTOS FUNCIONALES
+## REQUERIMIENTOS FUNCIONALES
 
 •	Creación de cuenta de usuario: El sistema debe permitir a los usuarios registrarse y crear una cuenta única.
 
