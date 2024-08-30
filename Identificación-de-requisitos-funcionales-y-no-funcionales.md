@@ -1,7 +1,7 @@
 Nombre: Sebastian Orlando Manchabajoy Rosero
 Id: 899013
 
-### CASO DE ESTUDIO: FANDROID (1)
+# CASO DE ESTUDIO: FANDROID (1)
 
 ## REQUERIMIENTOS FUNCIONALES
 
@@ -20,7 +20,7 @@ Id: 899013
 •	Gestión de cuenta: Los usuarios deben poder acceder a su cuenta para ver el historial de compras, actualizar la información personal y la información de pago.
 
 
-REQUERIMIENTOS NO FUNCIONALES
+## REQUERIMIENTOS NO FUNCIONALES
 
 •	Disponibilidad: El sistema debe estar disponible al menos el 99.9% del tiempo.
 
@@ -35,10 +35,10 @@ REQUERIMIENTOS NO FUNCIONALES
 •	Mantenimiento: Se debe establecer un proceso de mantenimiento regular para realizar actualizaciones, solucionar problemas y aplicar parches de seguridad.
 
 
-CASO DE ESTUDIO: FANDROID (2)
+# CASO DE ESTUDIO: FANDROID (2)
 
 
-REQUERIMIENTOS FUNCIONALES 
+## REQUERIMIENTOS FUNCIONALES 
 
 •	Dispositivos: El sistema debe permitir que un usuario inicie sesión y realice transacciones desde cualquier dispositivo.
 
@@ -55,7 +55,7 @@ REQUERIMIENTOS FUNCIONALES
 •	Certificado de Canje: El sistema debe generar un certificado electrónico que el usuario pueda presentar en las tiendas afiliadas para reclamar su premio.
 
 
-REQUERIMIENTOS NO FUNCIONALES
+## REQUERIMIENTOS NO FUNCIONALES
 
 •	Seguridad: Toda la información sensible del usuario estará protegida mediante encriptación y se implementarán medidas para prevenir fraudes.
 
